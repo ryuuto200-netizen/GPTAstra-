@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#11101d"><title>RINGSHIFT — 月面カーリング</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="#" id="brand" aria-label="Ringshift ホーム"><i class="insignia" aria-hidden="true"></i> ASTRA<span class="hair"> / </span>ARCADE</a><div class="tools"><button class="tiny" id="sound" aria-label="効果音をオン" aria-pressed="false">音 OFF</button><button id="how" class="tiny" aria-label="遊び方">?</button></div></header>
+<main>
+<section id="lobby" class="lobby">
+<div class="poster"><canvas id="space" aria-hidden="true"></canvas><div class="posterType"><p class="category"><b></b> ORBITAL CURLING</p><h1>RING<span>SHIFT</span></h1><p class="jpTitle">月面カーリング</p></div><div class="caption"><i></i> LUNAR ORBIT <strong>01</strong></div></div>
+<div class="menu"><div class="menuTitle"><span class="cross">✳</span><div><h2>対戦を始める</h2><p>中心を奪え。最後の一投で、形勢は変わる。</p></div></div><div class="modeButtons"><button id="solo" class="primary"><small>SOLO</small><b>CPUと対戦</b></button><button id="duo" class="secondary"><small>VERSUS</small><b>ふたりで対戦</b></button></div></div>
+</section>
+<section id="game" hidden>
+<div class="scoreboard"><div class="player p0"><i></i><div><small>EMBER</small><b id="name0">あなた</b></div><strong id="score0">0</strong></div><div class="round"><small id="roundKicker">ROUND</small><b id="round">01 / 03</b></div><div class="player p1"><strong id="score1">0</strong><div><small>TIDE</small><b id="name1">CPU</b></div><i></i></div></div>
+<div class="field" id="field"><canvas id="rink" tabindex="0" aria-label="カーリング盤。スワイプで投球。キーボードでは左右で方向、上下で強さ、スペースで投球。"></canvas><div id="fieldStatus" aria-live="polite"></div></div>
+<div class="cockpit"><div class="turnBox"><small id="location"></small><h2 id="turn"></h2><p id="instruction"></p></div><div class="controlBox"><div class="meterLabel"><label for="power">パワー</label><output id="powerText">55%</output></div><input id="power" type="range" min="10" max="100" value="55" aria-label="投球の強さ"><div class="shots"><button id="left" aria-label="左に照準を動かす">◀</button><button id="fire">投げる</button><button id="right" aria-label="右に照準を動かす">▶</button></div></div></div>
+</section>
+</main>
+<footer><span>ASTRA ARCADE</span><span class="footline"></span><span>軌道競技部</span></footer>
+<dialog id="panel"><div id="panelBody"></div></dialog>
+<script src="physics.js"></script><script src="art.js"></script><script src="game.js"></script></body></html>
